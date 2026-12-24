@@ -1,1 +1,1 @@
-Office opens at 9.
+Office opens at 10.
